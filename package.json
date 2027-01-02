@@ -28,7 +28,7 @@
         "process": "^0.11.10",
         "ts-loader": "^10.0.1",
         "tsx": "^4.23.16",
-        "webpack": "^5.113.0",
+        "webpack": "^5.114.5",
         "webpack-dev-server": "^6.4.1"
     }
 }
